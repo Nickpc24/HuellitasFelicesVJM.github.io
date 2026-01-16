@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Registro Mascota</title>
+  <link rel="icon" href="Registro.png" type="image/png">
+	<link rel="stylesheet"  href="css/bootstrap.min.css">
+	<link rel="stylesheet"  href="css/miestilo2.css">
+  <link rel="stylesheet" type="text/css" href="principal.css">
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-secondary">
+    <div class="container-fluid">
+  <img src="icon.png" alt="Icono" width="40" height="40" class="d-inline-block align-text-top" style="margin-right: 15px;">
+  <a class="navbar-brand" href="Principal.html" style="color: black;">Huellitas Felices</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+  <br>
+  <br>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+							     <a class="nav-link" href="QuienesSomos.html">¿Quienes Somos?</a>
+					      </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="Registrarse.html">Registro Mascota</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="Servicios.html">Servicios</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="Clientes.html">Clientes</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="Promociones.html">Promociones</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="Fondos.html">Fondos</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+
+ <br>
+ <br>
+
+  <div class="container">
+    	<div class="col">
+			<img src="RM .png"class="img-fluid">
+		</div>	
+    <br>
+    <br>
+		<br>
+		<h1 class="text-center" style="color: rgb(224, 39, 63);"><strong>Registro Mascota</strong></h1>
+		<br>
+    <br>
+  	<div class="row">
+
+      <div class="col-6">
+        <div class="card">
+          <div class="card-body" style="background-color: rgb(199, 198, 198);">
+          <h3 class="text-center"> <strong>¡No te vas a arrepentir!  </strong></h3>
+          <p class="text-center">Tu mascota ANTES de Huellitas Felices: D=</p>
+          <img src="gatito_trsite.gif" width="175" height="150" >
+          <img src="dog-tired.gif" width="175" height="150" >
+          <img src="gato_triste.gif" width="200" height="150">
+          
+          <br>
+          <br>
+
+          <p class="text-center">Tu mascota DESPUES de Huellitas Felices: =D</p>
+          <img src="gatito_feliz.gif"  width="175" height="150">
+          <img src="perrito_feliz.gif"  width="200" height="150">
+          <img src="perro_feliz.gif" width="200" height="150">
+
+          </div>
+        </div>
+      </div>
+      
+
+
+      <div class="col-6 alif-self-center"> 
+        <div class="card bg-ligth gray">
+          <div class="card-body" style="background-color: rgb(249, 249, 207);">
+             <p class="text-center text-gray"><strong>Cada ladrido, ronroneo y salto de alegría merece ser cuidado.</strong> </p>
+             <hr>
+    
+           <form>
+
+                <div class="from-group">
+                <ion-icon name="happy-outline"></ion-icon>
+                <label for="cedula"> <strong> Nombre de la Mascota:  </strong></label>
+                <input type="text" name="nombretext" class="form-control" placeholder="Ingrese el nombre">
+
+
+                <br>
+
+
+              <div class="from-group">
+                <ion-icon name="paw-outline"></ion-icon>
+                <label for="genero"> <strong> Animal: </strong></label>
+                <div class="form-check">
+                  <input type="radio" name="generoradio" class="form-check-input">
+                  Perrito/a
+                </div>
+
+                <div class="form-check">
+                  <input type="radio" name="generoradio" class="form-check-input">
+                  Gatito/a
+                </div>
+
+              </div>
+
+              <br>
+
+                <div class="from-group">
+
+                  <ion-icon name="paw-outline"></ion-icon>
+                  <label for="raza"> <strong> Raza: </strong></label>
+                  <input type="text" name="razatext" class="form-control" placeholder="Ingrese la raza">
+
+                  <br>
+
+                  <ion-icon name="calendar-outline"></ion-icon>
+                  <label for="edad"> <strong>Fecha de Nacimiento: </strong></label>
+                  <input type="date" id="fechaNacimiento text-center" required>
+
+                  <br>
+                  <br>
+
+                  <ion-icon name="barbell-outline"></ion-icon>
+                  <label for="peso"><strong>Peso: </strong></label>
+                  <input type="text" name="pesotext" class="form-control" placeholder="Ingrese el peso">
+
+
+                  <br>
+                  <div class="d-grid gap-2 col-4 mx-auto">
+                    <a class="btn btn-secondary" type="submit" href="Clientes.html">Registrar =D</a>
+                  </div>
+                  <br>
+               </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <br>
+        <br>
+
+        <footer>
+          <div class="bg-transparent text-black text-center py-2 mt-2">
+             <p>&copy; 2025. Todos los derechos reservados</p>
+
+          </div>
+        </footer>
+
+</div>
+
+
+
+
+           </form>
+      </div>
+    </div>
+   </div>
+
+
+
+<script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+<script src="js/bootstrap.bundle.min.js"></script>
+<script src="js/jquery-3.6.1.min.js"></script> 
+<script src="js/popper.min.js"></script> 
+</body>
+</html>
+</html>

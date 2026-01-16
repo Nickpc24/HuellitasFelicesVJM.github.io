@@ -1,0 +1,740 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<title>Servicios</title>
+        <link rel="icon" href="iconservicios.png" type="image/png">
+		<link rel="stylesheet" href="css/bootstrap.min.css">
+		<link rel="stylesheet" type="text/css" href="principal.css">
+		
+	</head>
+	<body>
+		<nav class="navbar navbar-expand-lg navbar-dark bg-secondary">
+			<div class="container-fluid">
+				<img src="icon.png" alt="Icono" width="40" height="40" class="d-inline-block align-text-top" style="margin-right: 15px;">
+				<a class="navbar-brand" href="Principal.html" style="color: black;">Huellitas Felices</a>
+				<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+					<span class="navbar-toggler-icon"></span>
+				</button>
+	
+				<br>
+				<br>
+	
+				<div class="collapse navbar-collapse" id="navbarNav">
+					<ul class="navbar-nav ms-auto">
+						<li class="nav-item">
+							<a class="nav-link" href="QuienesSomos.html">¿Quienes Somos?</a>
+					    </li>
+						<li class="nav-item">
+							<a class="nav-link" href="Registrarse.html">Registro Mascota</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link" href="Servicios.html">Servicios</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link" href="Clientes.html">Clientes</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link" href="Promociones.html">Promociones</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link" href="Fondos.html">Fondos</a>
+						</li>
+					</ul>
+				</div>
+			</div>
+		</nav>
+	
+	
+		<br>
+		<br>
+		<br>
+	
+		<div class="container">
+				<div class="col">
+			<img src="S.png"class="img-fluid">
+		</div>
+		<br>
+		<br><br>
+		<h1 class="text-center" style="color: rgb(224, 39, 63);"><strong>Servicios</strong></h1>
+		<br>
+                <div class="row" >
+					<div class="col">
+						
+						<br>
+                        <p  style="color: rgb(47, 47, 116);">Somos un equipo unido por el cuidado, amor y pasion de las mascotas. Nos esforzamos por
+						brindar los mejores servicios, priorizando siempre la diversión, la tranquilidad y el bienestar de tu amigo peludo.
+						</p>
+						<br>
+		            </div>
+                </div>
+
+				<div class="container mt-4 ">
+					<div class="card p-3 shadow-sm" style="background-color: #d8ebff;;">
+					  <div class="row g-3 align-items-center">
+
+						<div class="col-md-4" style="background-color: #d8ebff;">
+						  <img src="guarderia.jpg" alt="Guarderia" class="img-fluid rounded-img" style="border-radius: 15px;">
+						</div>
+
+						<!-- Guarderia -->
+						<div class="col-md-8" style="background-color: #d8ebff;">
+						  <h4 class="text-primary">Guarderia</h4>
+						  <p>Las funciones de la guarderia se basan en la alimentacion, el paseo y cuidado a tu amigo peludo con el mismo amor y 
+							dedicación que tú. A diferencia de una residencia canina, tu perro no estará encerrado en una jaula. Disfrutará de un segundo hogar, 
+							se integrará temporalmente en la guarderia y podrá sentirse más relajado y menos ansioso.</p>
+						  <p class="text-success fw-bold">Precio desde $30-$50 por noche</p>
+						  <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#formularioModal">Solicitar servicio</button>
+						</div>
+					  </div>
+					</div>
+				  </div>
+				</div>
+
+				<div class="modal fade" id="formularioModal" tabindex="-1" aria-labelledby="modalLabel" aria-hidden="true">
+					<div class="modal-dialog" >
+					  <div class="modal-content" style="background-color: #d8ebff;">
+						<div class="modal-header" style="background-color: #71b5ff;">
+						  <h5 class="modal-title" id="modalLabel">Reserva para la Guarderia</h5>
+						  <img  src="guarderiaa.png" width="50" height="50" style="display: block; margin: auto;"> 
+						  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+						</div>
+						<div class="modal-body">
+						  <form id="miFormulario">
+							<div class="mb-3">
+							  <ion-icon name="happy-outline"></ion-icon>
+							  <label for="nombre" class="form-label">Nombre de la Mascota:</label>
+							  <input type="text" class="form-control" id="nombre" placeholder="Ingrese el nombre de su mascota">
+							</div>
+
+							
+							<div class="mb-3">
+								<ion-icon name="call-outline"></ion-icon>
+								<label for="mensaje" class="form-label">Telefono:</label>
+								<input type="text" class="form-control" id="nombre" placeholder="Ingrese su numero" >
+							</div>
+
+
+							<div class="mb-3">
+								<ion-icon name="calendar-number-outline"></ion-icon>
+							  <label for="email" class="form-label">Fecha de Ingreso:</label>
+							  <input type="date" class="form-control" id="fechaIngreso" >
+							</div>
+
+							<div class="mb-3">
+								<ion-icon name="calendar-number-outline"></ion-icon>
+								<label for="fechaSalida" class="form-label">Fecha de Salida</label>
+								<input type="date" class="form-control" id="fechaSalida" >
+							</div>
+
+							<div class="mb-3">
+								<label for="mensaje" class="form-label">Mensaje</label>
+								<textarea class="form-control" id="mensaje" rows="3" placeholder="Escribe tu mensaje"></textarea>
+							  </div>
+
+							<div class="d-grid gap-2 col-4 mx-auto">
+							    <button type="submit" class="btn btn-success" data-bs-toggle="modal" data-bs-target="#formularioModal">Enviar</button>
+						    </div>
+						</form>
+						</div>
+					  </div>
+					</div>
+				</div>
+
+
+
+
+				  <!-- Paseo divertido -->
+				<div class="container mt-4">
+					<div class="card p-3 shadow-sm" style="background-color: #ffcfef;">
+					  <div class="row g-3 align-items-center">
+
+						<div class="col-md-4"  style="background-color: #ffcfef;">
+						  <img src="paseo.png" alt="Paseo" class="img-fluid rounded-img" style="border-radius: 15px;">
+						</div>
+
+						<div class="col-md-8"  style="background-color: #ffcfef;">
+						  <h4 class="text-danger">Paseo Divertido</h4>
+						  <p>Le ofrecemos paseos tranquilos y relajados para su mascota. Nuestros paseadores no acudirán a parques para perros ni soltarán a su perro de la 
+							correa en áreas públicas. Los paseos se realizarán únicamente en las frescas horas de la mañana o la tarde para mayor comodidad y seguridad.</p>
+						  <p class="text-success fw-bold"> Tiempo de paseo: Entre 45-50 minutos. Precio $15 por paseo. </p>
+						  <button class="btn btn-danger" data-bs-toggle="modal" data-bs-target="#formularioModal2">Solicitar servicio</button>
+						</div>
+					  </div>
+					</div>
+				  </div>
+				</div>
+
+				<div class="modal fade" id="formularioModal2" tabindex="-1" aria-labelledby="modalLabel" aria-hidden="true">
+					<div class="modal-dialog">
+					  <div class="modal-content" style="background-color: #ffcfef;;">
+						<div class="modal-header" style="background-color: #dc8ec2;;">
+						  <h5 class="modal-title" id="modalLabel">Reserva para Paseo Divertido</h5>
+						  <img  src="paseodiver.png" width="50" height="50" style="display: block; margin: auto;">
+						  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+						</div>
+						<div class="modal-body">
+						  <form id="miFormulario">
+							<div class="mb-3">
+								<ion-icon name="happy-outline"></ion-icon>
+								<label for="nombre" class="form-label">Nombre de la Mascota:</label>
+								<input type="text" class="form-control" id="nombre" placeholder="Ingrese el nombre de su mascota"> 
+							</div>
+  
+							  
+							<div class="mb-3">
+								  <ion-icon name="call-outline"></ion-icon>
+								  <label for="Telefono" class="form-label">Telefono:</label>
+								  <input type="text" class="form-control" id="nombre" placeholder="Ingrese su numero" >
+							</div>
+  
+
+				            <div class="mb-3">
+					            <ion-icon name="compass-outline"></ion-icon>
+                                <label for="direccion" class="form-label">Direccion:</label>
+					            <input type="text" class="form-control" id="nombre" placeholder="Ingrese su direccion" >
+			                </div>
+
+							<div class="mb-3">
+								<ion-icon name="alarm-outline"></ion-icon>
+                                <label for="horaIngreso" class="form-label">Hora:</label>
+                                <input type="time" class="form-control" id="horaIngreso" >
+                            </div>
+
+							<div class="d-grid gap-2 col-4 mx-auto">
+							    <button type="submit" class="btn btn-success" data-bs-toggle="modal" data-bs-target="#formularioModal2">Enviar</button>
+						    </div>
+
+						  </form>
+						</div>
+					  </div>
+					</div>
+				</div>
+
+
+
+				  
+				  <!-- Niñera/o -->
+				<div class="container mt-4">
+					<div class="card p-3 shadow-sm" style="background-color: #d3bdfc;">
+					  <div class="row g-3 align-items-center">
+
+						<div class="col-md-4" style="background-color: #d3bdfc;">
+						  <img src="niñera.avif" alt="Pet Sitting" class="img-fluid rounded-img" style="border-radius: 15px;">
+						</div>
+
+						<div class="col-md-8" style="background-color: #d3bdfc;"> 
+						  <h4 style="color: rgb(117, 26, 117);">Niñera/o</h4>
+						  <p>Contamos con una niñera/o que se aloje en tu hogar, en una habitación de invitados, 
+							elimina el estrés de tener que dejar a tu querida mascota en una perrera o gatera, donde podría regresar enferma o estresada. </p>
+						  <p class="text-success fw-bold">Precio desde $20-$40 por noche</p>
+						  <button class="btn text-white" style="background-color: rgb(117, 26, 117);" data-bs-toggle="modal" data-bs-target="#formularioModal3">Solicitar servicio</button>
+						</div>
+					  </div>
+					</div>
+				  </div>
+				</div>
+
+				<div class="modal fade" id="formularioModal3" tabindex="-1" aria-labelledby="modalLabel" aria-hidden="true">
+					<div class="modal-dialog">
+					  <div class="modal-content"  style="background: #d3bdfc;">
+						<div class="modal-header" style="background: #a57def;">
+							<h5 class="modal-title" id="modalLabel">Reserva para Niñera/o</h5>
+							<img  src="niñeraa.png" width="50" height="50" style="display: block; margin: auto;">
+						  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+						</div>
+						<div class="modal-body">
+						  <form id="miFormulario">
+							    <div class="mb-3">
+								    <ion-icon name="happy-outline"></ion-icon>
+								    <label for="nombre" class="form-label">Nombre de la Mascota:</label>
+								    <input type="text" class="form-control" id="nombre" placeholder="Ingrese el nombre de su mascota" >
+							    </div>
+  
+							  
+							    <div class="mb-3">
+								  <ion-icon name="call-outline"></ion-icon>
+								  <label for="mensaje" class="form-label">Telefono:</label>
+								  <input type="text" class="form-control" id="nombre" placeholder="Ingrese su numero" >
+							    </div>
+  
+							    <div class="mb-3">
+								  <ion-icon name="compass-outline"></ion-icon>
+								  <label for="direccion" class="form-label">Direccion:</label>
+								  <input type="text" class="form-control" id="nombre" placeholder="Ingrese su direccion" >
+							    </div>
+  
+  
+							    <div class="mb-3">
+								  <ion-icon name="calendar-number-outline"></ion-icon>
+								  <label for="email" class="form-label">Fecha de Ingreso:</label>
+								  <input type="date" class="form-control" id="fechaIngreso" >
+							    </div>
+  
+							    <div class="mb-3">
+								  <ion-icon name="calendar-number-outline"></ion-icon>
+								  <label for="fechaSalida" class="form-label">Fecha de Salida</label>
+								  <input type="date" class="form-control" id="fechaSalida" >
+								</div>
+
+								<div class="mb-3">
+									<ion-icon name="document-text-outline"></ion-icon>
+									<label for="mensaje" class="form-label">Mensaje</label>
+									<textarea class="form-control" id="mensaje" rows="3" placeholder="Escribe tu mensaje"></textarea>
+								  </div>
+
+								<div class="d-grid gap-2 col-4 mx-auto">
+									<button type="submit" class="btn btn-success" data-bs-toggle="modal" data-bs-target="#formularioModal3">Enviar</button>
+								</div>
+	
+						  </form>
+						</div>
+					  </div>
+					</div>
+				</div>
+
+
+
+
+
+				<!-- Visitas a Domicilio -->
+				<div class="container mt-4">
+					<div class="card p-3 shadow-sm" style="background-color: #acacac;">
+					  <div class="row g-3 align-items-center">
+
+						<div class="col-md-4" style="background-color: #acacac;">
+						  <img src="domicilio.png" alt="Visitas a Domicilio" class="img-fluid rounded-img" style="border-radius: 15px;">
+						</div>
+
+						<div class="col-md-8" style="background-color: #acacac;">
+						  <h4 style="color: rgb(42, 42, 42);">Visitas a Domicilio</h4>
+						  <p>Las visitas a domicilio consisten en que un cuidador de mascotas acuda a tu hogar utilizando una llave de repuesto que le proporcionas durante un encuentro previo.</p>
+
+							<p>El servicio incluye:</p>
+							<p>- Alimentación diaria y reposición de agua fresca por la mañana y por la noche.</p>
+							<p>- Limpieza de cajas de arena y recolección de excrementos.</p>
+
+						  <p class="text-success fw-bold">Precio: Una visita al día de 25 minutos cuesta $30.
+							Dos visitas diarias de 25 minutos desde $60</p>
+						  <button class="btn text-white"  style="background-color: rgb(85, 85, 85);" data-bs-toggle="modal" data-bs-target="#formularioModal4">Solicitar servicio</button>
+						</div>
+					  </div>
+					</div>
+				  </div>
+				</div>
+
+				<div class="modal fade" id="formularioModal4" tabindex="-1" aria-labelledby="modalLabel" aria-hidden="true">
+					<div class="modal-dialog">
+					  <div class="modal-content" style="background-color: #acacac;">
+						<div class="modal-header" style="background-color: #7d7d7d;">
+						  <h5 class="modal-title" id="modalLabel">Reserva para Visitas a Domicilio</h5>
+						  <img  src="domicilioo.png" width="50" height="50" style="display: block; margin: auto;">
+						  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+						</div>
+						<div class="modal-body">
+						  <form id="miFormulario">
+							    <div class="mb-3">
+								    <ion-icon name="happy-outline"></ion-icon>
+								    <label for="nombre" class="form-label">Nombre de la Mascota:</label>
+								    <input type="text" class="form-control" id="nombre" placeholder="Ingrese el nombre de su mascota" >
+							    </div>
+  
+							  
+							    <div class="mb-3">
+								  <ion-icon name="call-outline"></ion-icon>
+								  <label for="mensaje" class="form-label">Telefono:</label>
+								  <input type="text" class="form-control" id="nombre" placeholder="Ingrese su numero" >
+							    </div>
+  
+							    <div class="mb-3">
+								  <ion-icon name="compass-outline"></ion-icon>
+								  <label for="direccion" class="form-label">Direccion:</label>
+								  <input type="text" class="form-control" id="nombre" placeholder="Ingrese su direccion" >
+							    </div>
+
+
+								<div class="mb-3">
+									<ion-icon name="document-text-outline"></ion-icon>
+									<label for="mensaje" class="form-label">Mensaje</label>
+									<textarea class="form-control" id="mensaje" rows="3" placeholder="Escribe tu mensaje"></textarea>
+								  </div>
+
+								<div class="d-grid gap-2 col-4 mx-auto">
+									<button type="submit" class="btn btn-success" data-bs-toggle="modal" data-bs-target="#formularioModal4">Enviar</button>
+								</div>
+	
+						  </form>
+						</div>
+					  </div>
+					</div>
+				</div>
+
+
+
+
+				<!-- Taxi para mascotas -->
+				<div class="container mt-4">
+					<div class="card p-3 shadow-sm" style="background-color: #d8ebff;">
+					  <div class="row g-3 align-items-center">
+
+						<div class="col-md-4" style="background-color: #d8ebff;">
+						  <img src="taxi.webp" alt="Pet Sitting" class="img-fluid rounded-img" style="border-radius: 15px;">
+						</div>
+
+						<div class="col-md-8" style="background-color: #d8ebff;">
+						  <h4 class="text-primary">Taxi para mascotas</h4>
+						  <p>Los taxis para mascotas son la solución ideal para llevar a tu mascota a sus citas de peluquería o controles veterinarios durante la semana laboral 
+							(de lunes a viernes). También son 
+							perfectos para recoger y dejar a tu mascota al inicio o final de su estadía, especialmente si llegas tarde o tienes poco tiempo disponible.</p>
+							<p>Los precios aproximados son los siguientes:</p>
+						  <p class="text-success fw-bold"> 
+							0 a 5 km: desde $3 -
+							5 km a 10 km: desde $7 -
+							10 km a 25 km: desde $15 -
+							25 km a 50 km: desde $25 </p>
+						  <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#formularioModal5">Solicitar servicio</button>
+						</div>
+					  </div>
+					</div>
+				  </div>
+				</div>
+
+
+				<div class="modal fade" id="formularioModal5" tabindex="-1" aria-labelledby="modalLabel" aria-hidden="true">
+					<div class="modal-dialog">
+					  <div class="modal-content" style="background-color: #d8ebff;">
+						<div class="modal-header" style="background-color: #71b5ff;">
+						  <h5 class="modal-title" id="modalLabel">Reserva para Taxi</h5>
+						  <img  src="taxii.png" width="50" height="50" style="display: block; margin: auto;">
+						  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+						</div>
+						<div class="modal-body">
+						  <form id="miFormulario">
+							    <div class="mb-3">
+								    <ion-icon name="happy-outline"></ion-icon>
+								    <label for="nombre" class="form-label">Nombre de la Mascota:</label>
+								    <input type="text" class="form-control" id="nombre" placeholder="Ingrese el nombre de su mascota" >
+							    </div>
+  
+							  
+							    <div class="mb-3">
+								  <ion-icon name="call-outline"></ion-icon>
+								  <label for="mensaje" class="form-label">Telefono:</label>
+								  <input type="text" class="form-control" id="nombre" placeholder="Ingrese su numero" >
+							    </div>
+  
+							    <div class="mb-3">
+								  <ion-icon name="compass-outline"></ion-icon>
+								  <label for="direccion" class="form-label">Direccion:</label>
+								  <input type="text" class="form-control" id="nombre" placeholder="Ingrese su direccion" >
+							    </div>
+
+								<div class="from-group">
+									<ion-icon name="paw-outline"></ion-icon>
+									<label for="Distancia">Distancia/Km</label>
+									<div class="form-check">
+									  <input type="radio" name="Distanciaradio" class="form-check-input">
+									  0 a 5 km: desde $3
+									</div>
+					
+									<div class="form-check">
+									  <input type="radio" name="Distanciaradio" class="form-check-input">
+									  5 km a 10 km: desde $7
+									</div>
+
+									<div class="form-check">
+										<input type="radio" name="Distanciaradio" class="form-check-input">
+										10 km a 25 km: desde $15
+									</div>
+
+									<div class="form-check">
+										<input type="radio" name="Distanciaradio" class="form-check-input">
+										25 km a 50 km: desde $25
+									</div>
+								</div>
+
+								<br>
+
+								<div class="mb-3">
+									<ion-icon name="calendar-number-outline"></ion-icon>
+								  <label for="email" class="form-label">Fecha:</label>
+								  <input type="date" class="form-control" id="fechaIngreso" >
+								</div>
+
+
+								<div class="mb-3">
+									<ion-icon name="alarm-outline"></ion-icon>
+									<label for="horaIngreso" class="form-label">Hora:</label>
+									<input type="time" class="form-control" id="horaIngreso" >
+								</div>
+
+								<div class="mb-3">
+									<ion-icon name="document-text-outline"></ion-icon>
+									<label for="mensaje" class="form-label">Mensaje</label>
+									<textarea class="form-control" id="mensaje" rows="3" placeholder="Escribe tu mensaje"></textarea>
+								</div>
+
+								<div class="d-grid gap-2 col-4 mx-auto">
+									<button type="submit" class="btn btn-success" data-bs-toggle="modal" data-bs-target="#formularioModal5">Enviar</button>
+								</div>
+	
+						  </form>
+						</div>
+					  </div>
+					</div>
+				</div>
+
+
+
+
+
+				<!-- Baño y corte de pelo -->
+				<div class="container mt-4">
+					<div class="card p-3 shadow-sm" style="background-color: #ffcfef;">
+					  <div class="row g-3 align-items-center">
+
+						<div class="col-md-4" style="background-color: #ffcfef;">
+						  <img src="aseo.webp" alt="Pet Sitting" class="img-fluid rounded-img" style="border-radius: 15px;">
+						</div>
+
+						<div class="col-md-8" style="background-color: #ffcfef;">
+						  <h4 class="text-danger">Baño y corte de pelo</h4>
+						  <p>Mantener a tu mascota limpia y bien arreglada es esencial para su salud y bienestar. Nuestro servicio 
+							de aseo y corte de pelo está diseñado para cubrir todas las necesidades de tu compañero peludo, garantizando 
+							que luzca y se sienta genial.</p>
+							<p>El servicio incluye:</p>
+							<p>Baño completo: Limpieza profunda con productos suaves y adaptados al tipo de pelaje.</p>
+							<p>Corte de pelo profesional: Según la raza y las preferencias del dueño.</p>
+							<p>Limpieza de oídos: Desinfección y eliminación de cera para prevenir infecciones.</p>
+						  <p class="text-success fw-bold">Precio $25</p>
+						  <button class="btn btn-danger" data-bs-toggle="modal" data-bs-target="#formularioModal6">Solicitar servicio</button>
+						</div>
+					  </div>
+					</div>
+				  </div>
+				</div>
+
+
+				<div class="modal fade" id="formularioModal6" tabindex="-1" aria-labelledby="modalLabel" aria-hidden="true">
+					<div class="modal-dialog">
+					  <div class="modal-content" style="background-color: #ffcfef;;">
+						<div class="modal-header" style="background-color: #dc8ec2;;">
+						  <h5 class="modal-title" id="modalLabel">Reserva para Baño y Corte</h5>
+						  <img  src="bañoo.png" width="50" height="50" style="display: block; margin: auto;">
+						  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+						</div>
+						<div class="modal-body">
+						  <form id="miFormulario">
+							    <div class="mb-3">
+								    <ion-icon name="happy-outline"></ion-icon>
+								    <label for="nombre" class="form-label">Nombre de la Mascota:</label>
+								    <input type="text" class="form-control" id="nombre" placeholder="Ingrese el nombre de su mascota">
+							    </div>
+  
+							  
+							    <div class="mb-3">
+								  <ion-icon name="call-outline"></ion-icon>
+								  <label for="mensaje" class="form-label">Telefono:</label>
+								  <input type="text" class="form-control" id="nombre" placeholder="Ingrese su numero" >
+							    </div>
+  
+							    <div class="mb-3">
+								  <ion-icon name="compass-outline"></ion-icon>
+								  <label for="direccion" class="form-label">Direccion:</label>
+								  <input type="text" class="form-control" id="nombre" placeholder="Ingrese su direccion" >
+							    </div>
+
+
+								<div class="mb-3">
+									<ion-icon name="calendar-number-outline"></ion-icon>
+								  <label for="email" class="form-label">Fecha:</label>
+								  <input type="date" class="form-control" id="fechaIngreso" >
+								</div>
+
+
+								<div class="mb-3">
+									<ion-icon name="alarm-outline"></ion-icon>
+									<label for="horaIngreso" class="form-label">Hora:</label>
+									<input type="time" class="form-control" id="horaIngreso" >
+								</div>
+
+								<div class="d-grid gap-2 col-4 mx-auto">
+									<button type="submit" class="btn btn-success" data-bs-toggle="modal" data-bs-target="#formularioModal6">Enviar</button>
+								</div>
+						  </form>
+						</div>
+					  </div>
+					</div>
+				</div>
+
+
+
+
+
+
+				<!-- Entrenamiento -->
+				<div class="container mt-4">
+					<div class="card p-3 shadow-sm" style="background-color: #d3bdfc;">
+					  <div class="row g-3 align-items-center">
+
+						<div class="col-md-4" style="background-color: #d3bdfc;">
+						  <img src="entrenamiento.jpg" alt="Pet Sitting" class="img-fluid rounded-img" style="border-radius: 15px;">
+						</div>
+
+						<div class="col-md-8" style="background-color: #d3bdfc;">
+						  <h4 style="color: rgb(117, 26, 117);">Entrenamiento</h4>
+						  <p>Nuestro curso de entrenamiento de 6 semanas está diseñado para mejorar el comportamiento y la obediencia de tu mascota mediante técnicas positivas y 
+							efectivas. Con una duración de 1 hora y 30 minutos por sesión, trabajaremos en reforzar los buenos hábitos y corregir conductas no deseadas.</p>
+						  <p class="text-success fw-bold">Precio $200</p>
+						  <button class="btn text-white" style="background-color: rgb(117, 26, 117);" data-bs-toggle="modal" data-bs-target="#formularioModal7">Solicitar servicio</button>
+						</div>
+					  </div>
+					</div>
+				  </div>
+				</div>
+
+
+				<div class="modal fade" id="formularioModal7" tabindex="-1" aria-labelledby="modalLabel" aria-hidden="true">
+					<div class="modal-dialog">
+					  <div class="modal-content"  style="background: #d3bdfc;">
+						<div class="modal-header" style="background: #a57def;">
+						  <h5 class="modal-title" id="modalLabel">Reserva para Entrenamiento</h5>
+						  <img  src="entrenamientoo.png" width="50" height="50" style="display: block; margin: auto;">
+						  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+						</div>
+						<div class="modal-body">
+						  <form id="miFormulario">
+							    <div class="mb-3">
+								    <ion-icon name="happy-outline"></ion-icon>
+								    <label for="nombre" class="form-label">Nombre de la Mascota:</label>
+								    <input type="text" class="form-control" id="nombre" placeholder="Ingrese el nombre de su mascota">
+							    </div>
+  
+							  
+							    <div class="mb-3">
+								  <ion-icon name="call-outline"></ion-icon>
+								  <label for="mensaje" class="form-label">Telefono:</label>
+								  <input type="text" class="form-control" id="nombre" placeholder="Ingrese su numero" >
+							    </div>
+  
+							    <div class="mb-3">
+								  <ion-icon name="compass-outline"></ion-icon>
+								  <label for="direccion" class="form-label">Direccion:</label>
+								  <input type="text" class="form-control" id="nombre" placeholder="Ingrese su direccion" >
+							    </div>
+
+
+								<div class="mb-3">
+									<ion-icon name="calendar-number-outline"></ion-icon>
+								  <label for="email" class="form-label">Fecha:</label>
+								  <input type="date" class="form-control" id="fechaIngreso" >
+								</div>
+
+
+								<div class="mb-3">
+									<ion-icon name="alarm-outline"></ion-icon>
+									<label for="horaIngreso" class="form-label">Hora:</label>
+									<input type="time" class="form-control" id="horaIngreso" >
+								</div>
+
+								<div class="mb-3">
+									<ion-icon name="document-text-outline"></ion-icon>
+									<label for="mensaje" class="form-label">Mensaje</label>
+									<textarea class="form-control" id="mensaje" rows="3" placeholder="Escribe tu mensaje"></textarea>
+								</div>
+
+								<div class="d-grid gap-2 col-4 mx-auto">
+									<button type="submit" class="btn btn-success" data-bs-toggle="modal" data-bs-target="#formularioModal7">Enviar</button>
+								</div>
+						  </form>
+						</div>
+					  </div>
+					</div>
+				</div>
+
+
+				<!-- Atencion 24 horas -->
+				<div class="container mt-4">
+					<div class="card p-3 shadow-sm" style="background-color: #acacac;">
+					  <div class="row g-3 align-items-center">
+
+						<div class="col-md-4" style="background-color: #acacac;">
+						  <img src="24 horas.jpg" alt="Pet Sitting" class="img-fluid rounded-img" style="border-radius: 15px;">
+						</div>
+
+						<div class="col-md-8" style="background-color: #acacac;">
+						  <h4 style="color: rgb(42, 42, 42);">Atención las 24 horas</h4>
+						  <p> ¿Su mascota necesita una supervisión y un control estrictos? Es posible que su mascota haya 
+						  sido sometida recientemente a una operación, como una esterilización. Es posible que necesite medicación oral o inyecciones.</p>
+						  <p class="text-success fw-bold">Precio de $50 la noche</p>
+						  <button class="btn text-white"  style="background-color: rgb(42, 42, 42);"data-bs-toggle="modal" data-bs-target="#formularioModal8">Solicitar servicio</button>
+						</div>
+					  </div>
+					</div>
+				  </div>
+				</div>
+				<br>
+				<br>
+
+
+				<div class="modal fade" id="formularioModal8" tabindex="-1" aria-labelledby="modalLabel" aria-hidden="true">
+					<div class="modal-dialog">
+					  <div class="modal-content" style="background-color: #acacac;">
+						<div class="modal-header" style="background-color: #7d7d7d;">
+						  <h5 class="modal-title" id="modalLabel">Reserva para la Guarderia</h5>
+						  <img  src="guarderiaa.png" width="50" height="50" style="display: block; margin: auto;"> 
+						  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+						</div>
+						<div class="modal-body">
+						  <form id="miFormulario">
+							<div class="mb-3">
+							  <ion-icon name="happy-outline"></ion-icon>
+							  <label for="nombre" class="form-label">Nombre de la Mascota:</label>
+							  <input type="text" class="form-control" id="nombre" placeholder="Ingrese el nombre de su mascota">
+							</div>
+
+							
+							<div class="mb-3">
+								<ion-icon name="call-outline"></ion-icon>
+								<label for="mensaje" class="form-label">Telefono:</label>
+								<input type="text" class="form-control" id="nombre" placeholder="Ingrese su numero" >
+							</div>
+
+
+							<div class="mb-3">
+								<ion-icon name="calendar-number-outline"></ion-icon>
+							  <label for="email" class="form-label">Fecha de Ingreso:</label>
+							  <input type="date" class="form-control" id="fechaIngreso" >
+							</div>
+
+							<div class="mb-3">
+								<ion-icon name="calendar-number-outline"></ion-icon>
+								<label for="fechaSalida" class="form-label">Fecha de Salida:</label>
+								<input type="date" class="form-control" id="fechaSalida" >
+							</div>
+
+							<div class="mb-3">
+								<ion-icon name="document-text-outline"></ion-icon>
+								<label for="mensaje" class="form-label">Mensaje:</label>
+								<textarea class="form-control" id="mensaje" rows="3" placeholder="Escribe tu mensaje"></textarea>
+							  </div>
+
+							<div class="d-grid gap-2 col-4 mx-auto">
+							    <button type="submit" class="btn btn-success" data-bs-toggle="modal" data-bs-target="#formularioModal8">Enviar</button>
+						    </div>
+						</form>
+						</div>
+					  </div>
+					</div>
+				</div>
+
+
+
+	</body>
+	<script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+	<script src="js/bootstrap.min.js"></script>
+	<script src="js/jquery-3.7.1.min.js"></script>
+	<script src="js/popper.min.js"></script>
+</html>

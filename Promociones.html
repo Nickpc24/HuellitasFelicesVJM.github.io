@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<title>Promociones</title>
+        <link rel="icon" href="iconpromo.png" type="image/png">
+		<link rel="stylesheet" href="css/bootstrap.min.css">
+		<link rel="stylesheet" type="text/css" href="principal.css">
+		
+	</head>
+	<body>
+		<nav class="navbar navbar-expand-lg navbar-dark bg-secondary">
+			<div class="container-fluid">
+				<img src="icon.png" alt="Icono" width="40" height="40" class="d-inline-block align-text-top" style="margin-right: 15px;">
+				<a class="navbar-brand" href="Principal.html" style="color: black;">Huellitas Felices</a>
+				<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+					<span class="navbar-toggler-icon"></span>
+				</button>
+	
+				<br>
+				<br>
+	
+				<div class="collapse navbar-collapse" id="navbarNav">
+					<ul class="navbar-nav ms-auto">
+						<li class="nav-item">
+							<a class="nav-link" href="QuienesSomos.html">¿Quienes Somos?</a>
+					    </li>
+						<li class="nav-item">
+							<a class="nav-link" href="Registrarse.html">Registro Mascota</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link" href="Servicios.html">Servicios</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link" href="Clientes.html">Clientes</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link" href="Promociones.html">Promociones</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link" href="Fondos.html">Fondos</a>
+						</li>
+					</ul>
+				</div>
+			</div>
+		</nav>
+
+        <br>
+        <br>
+        
+		<div class="col">
+			<img src="P.png"class="img-fluid">
+		</div>
+
+        <div class="container">
+            <div class="row">
+                <div class="col">
+                    <br>
+		<h1 class="text-center" style="color: rgb(224, 39, 63);"><strong>Promociones</strong></h1>
+		
+		<br>
+                    <br>
+                </div>
+            </div>
+        </div>
+	
+		<br>
+		<br>
+	
+		<div class="container align-items-center">
+            <div class="row">
+                <div class="card col-md-5 offset-md-1" style="background-color: rgb(166, 244, 166);">
+                        <h2 class="text-center">Primer Baño</h2>
+                        <img src="baño.png" width="75" height="75">
+                        <br>
+                    <p>Al solicitar por primera vez el servicio de <strong> Aseo y corte de pelo</strong> obtendras un 20% de descuento.</p>
+                    <br>
+                    <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#formularioModal">Solicitar promocion</button>
+                </div>
+
+
+
+				<div class="modal fade" id="formularioModal" tabindex="-1" aria-labelledby="modalLabel" aria-hidden="true">
+					<div class="modal-dialog">
+					  <div class="modal-content" style="background-color: #cdffa9;">
+						<div class="modal-header" style="background-color: #7aec60;">
+						  <h5 class="modal-title" id="modalLabel">Promocion de Baño y Corte de pelo (20% Descuento)</h5>
+						  <img  src="bañoo.png" width="50" height="50" style="display: block; margin: auto;">
+						  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+						</div>
+						<div class="modal-body">
+						  <form id="miFormulario">
+							    <div class="mb-3">
+								    <ion-icon name="happy-outline"></ion-icon>
+								    <label for="nombre" class="form-label">Nombre de la Mascota:</label>
+								    <input type="text" class="form-control" id="nombre" placeholder="Ingrese el nombre de su mascota">
+							    </div>
+  
+							  
+							    <div class="mb-3">
+								  <ion-icon name="call-outline"></ion-icon>
+								  <label for="mensaje" class="form-label">Telefono:</label>
+								  <input type="text" class="form-control" id="nombre" placeholder="Ingrese su numero" >
+							    </div>
+  
+							    <div class="mb-3">
+								  <ion-icon name="compass-outline"></ion-icon>
+								  <label for="direccion" class="form-label">Direccion:</label>
+								  <input type="text" class="form-control" id="nombre" placeholder="Ingrese su direccion" >
+							    </div>
+
+
+								<div class="mb-3">
+									<ion-icon name="calendar-number-outline"></ion-icon>
+								  <label for="email" class="form-label">Fecha:</label>
+								  <input type="date" class="form-control" id="fechaIngreso" >
+								</div>
+
+
+								<div class="mb-3">
+									<ion-icon name="alarm-outline"></ion-icon>
+									<label for="horaIngreso" class="form-label">Hora:</label>
+									<input type="time" class="form-control" id="horaIngreso" >
+								</div>
+
+								<div class="d-grid gap-2 col-4 mx-auto">
+									<button type="submit" class="btn btn-success" data-bs-toggle="modal" data-bs-target="#formularioModal">Enviar</button>
+								</div>
+						  </form>
+						</div>
+					  </div>
+					</div>
+				</div>
+
+                <br>
+                
+                <div class="card col-md-5 offset-md-1" style="background-color: rgb(166, 244, 166);">
+                    <h2 class="text-center">Oferta Amigo</h2>
+                    <img src="promo.png" width="75" height="75">
+                    <br>
+                    <p>Ofrece un descuento del 10% en la próxima consulta si un cliente refiere a un amigo o familiar. 
+                    <strong> Valido para cualquier servicio.</strong></p>
+                    <br>
+                    <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#formularioModal2">Solicitar Promocion</button>
+                    <br>
+                    <br>
+                </div>
+
+
+				<div class="modal fade" id="formularioModal2" tabindex="-1" aria-labelledby="modalLabel" aria-hidden="true">
+					<div class="modal-dialog" >
+					  <div class="modal-content" style="background-color: #cdffa9;">
+						<div class="modal-header" style="background-color: #7aec60;">
+						  <h5 class="modal-title" id="modalLabel">Puede solicitar cualquier servicio (10% Descuento)</h5>
+						  <img  src="guarderiaa.png" width="50" height="50" style="display: block; margin: auto;"> 
+						  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+						</div>
+						<div class="modal-body">
+						  <form id="miFormulario">
+							<div class="mb-3">
+							  <ion-icon name="happy-outline"></ion-icon>
+							  <label for="nombre" class="form-label">Nombre de la Mascota:</label>
+							  <input type="text" class="form-control" id="nombre" placeholder="Ingrese el nombre de su mascota">
+							</div>
+
+							
+							<div class="mb-3">
+								<ion-icon name="call-outline"></ion-icon>
+								<label for="mensaje" class="form-label">Telefono:</label>
+								<input type="text" class="form-control" id="nombre" placeholder="Ingrese su numero" >
+							</div>
+
+
+							<div class="mb-3">
+								<ion-icon name="calendar-number-outline"></ion-icon>
+							  <label for="email" class="form-label">Fecha de Ingreso:</label>
+							  <input type="date" class="form-control" id="fechaIngreso" >
+							</div>
+							
+
+							<div class="mb-3">
+								<label for="mensaje" class="form-label">Mensaje</label>
+								<textarea class="form-control" id="mensaje" rows="3" placeholder="Escribe tu mensaje"></textarea>
+							</div>
+
+							<div class="d-grid gap-2 col-4 mx-auto">
+								<button type="submit" class="btn btn-success" data-bs-toggle="modal" data-bs-target="#formularioModal2">Enviar</button>
+							</div>
+						</form>
+						</div>
+					  </div>
+					</div>
+				</div>
+
+
+
+            </div>
+        </div>
+
+        <br>
+        <br>
+        <br>
+
+    
+	</body>
+	<script src="js/bootstrap.min.js"></script>
+	<script src="js/jquery-3.7.1.min.js"></script>
+	<script src="js/popper.min.js"></script>
+</html>
